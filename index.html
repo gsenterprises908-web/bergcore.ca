@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
-<link rel="icon" href="data:,">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' fill='%23080706'/%3E%3Ccircle cx='24' cy='24' r='20' fill='none' stroke='%23c9a45c' stroke-width='2'/%3E%3Cpath d='M9 33 L19 16 L25 25 L29 19 L39 33 Z' fill='none' stroke='%23e9d09a' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E">
 <title>Bergcore Canada — From the Himalayas. Made in India. Proudly Canadian. | bergcore.ca</title>
 <meta name="description" content="From the Himalayas. Made in India. Proudly Canadian. Boxing Day Sale at Bergcore Canada: Shilajit Gold resin, Ashwagandha KSM-66, Turmeric KSM-Turmeric and the Bergcore Shaker — with Moringa, Triphala, Brahmi and Shatavari launching soon. Prices in CAD, shipped across Canada.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -34,9 +34,9 @@ h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.08;margin:0}
 .btn.ghost{background:rgba(8,7,6,.35);color:var(--gold2)}
 .btn.ghost:hover{background:rgba(201,164,92,.14);filter:none}
 :focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
-.preview{background:linear-gradient(90deg,#1d1509,#3d2d13 50%,#1d1509);color:var(--gold2);text-align:center;
+.announce{background:linear-gradient(90deg,#1d1509,#3d2d13 50%,#1d1509);color:var(--gold2);text-align:center;
   font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;padding:.6rem 1rem;border-bottom:1px solid var(--line)}
-.preview b{font-weight:600;color:#fff3d9}
+.announce b{font-weight:600;color:#fff3d9}
 header{position:sticky;top:0;z-index:50;background:rgba(8,7,6,.93);backdrop-filter:blur(14px);border-bottom:1px solid var(--line-soft)}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem 0}
 .logo{display:flex;align-items:center;gap:.75rem;text-decoration:none;min-height:44px}
@@ -107,15 +107,16 @@ section{padding:clamp(4rem,8.5vw,7rem) 0}
 .card ul li b{color:var(--gold2);font-weight:500;letter-spacing:.08em;text-transform:uppercase;font-size:.72rem;display:block;margin-bottom:.1rem}
 .price{margin-top:auto;color:var(--gold2);font-family:var(--serif);font-size:2rem;font-weight:600;letter-spacing:.04em;margin-bottom:1rem;line-height:1.15}
 .price s{color:var(--faint);font-size:1.25rem;margin-right:.6rem;text-decoration-thickness:1px;font-weight:500}
-.price .sale-note,.price .preview-note{display:block;font-family:var(--sans);font-size:.66rem;font-weight:500;
+.price .sale-note,.price .soon-note{display:block;font-family:var(--sans);font-size:.66rem;font-weight:500;
   letter-spacing:.26em;text-transform:uppercase;color:var(--gold);margin-top:.45rem}
 .card .btn{width:100%}
+.card .btn:disabled{cursor:not-allowed;opacity:.55}
 .story{background:var(--bg2);border-block:1px solid var(--line-soft)}
 .story .rule::after{background:var(--bg2)}
 .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2.2rem,6vw,5.5rem);align-items:center}
 .split .photo{border:1px solid var(--line);padding:16px;background:#0c0a08;position:relative}
 .split .photo::after{content:"";position:absolute;inset:28px;border:1px solid rgba(201,164,92,.25);pointer-events:none}
-.split .photo img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/4.3}
+.split .photo img{width:100%;height:100%;object-fit:contain;aspect-ratio:4/4.3;background:#0c0a08}
 .split h2{font-size:clamp(2.5rem,5vw,3.8rem);margin:1rem 0 1.2rem}
 .split h2 em{font-style:italic;color:var(--gold2)}
 .split p{color:var(--muted);margin:0 0 1.1rem;font-size:1.08rem}
@@ -169,10 +170,6 @@ footer{border-top:1px solid var(--line-soft);padding:4rem 0 2.6rem;background:#0
 @media (max-width:560px){.contact-actions{flex-direction:column}.contact-btn{width:100%}}
 .legal{margin-top:3rem;padding-top:1.7rem;border-top:1px solid var(--line-soft);color:var(--faint);font-size:.87rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 .legal span:last-child{flex-basis:100%;max-width:64rem}
-.toast{position:fixed;left:50%;bottom:calc(22px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));transform:translate(-50%,140%);
-  background:#1e1810;border:1px solid var(--gold);color:var(--ink);padding:1rem 1.6rem;z-index:80;max-width:min(92vw,500px);
-  text-align:center;transition:transform .35s,visibility .35s;visibility:hidden;box-shadow:0 18px 50px rgba(0,0,0,.65)}
-.toast.show{transform:translate(-50%,0);visibility:visible}
 @media (max-width:1080px){
   .grid{grid-template-columns:repeat(2,1fr)}
   .trust-grid{grid-template-columns:repeat(2,1fr)}
@@ -214,7 +211,7 @@ footer{border-top:1px solid var(--line-soft);padding:4rem 0 2.6rem;background:#0
 </head>
 <body>
 
-<div class="preview"><b>Boxing Day Sale</b> &nbsp;·&nbsp; Now on at <b>bergcore.ca</b> &nbsp;·&nbsp; Prices in CAD &nbsp;·&nbsp; Preview for approval</div>
+<div class="announce"><b>Boxing Day Sale</b> &nbsp;·&nbsp; Now on at <b>bergcore.ca</b> &nbsp;·&nbsp; Prices in CAD &nbsp;·&nbsp; Ships across Canada</div>
 
 <header>
   <div class="wrap nav">
@@ -282,7 +279,7 @@ footer{border-top:1px solid var(--line-soft);padding:4rem 0 2.6rem;background:#0
       <div class="sec-head">
         <p class="eyebrow">The Collection · Boxing Day Sale</p>
         <h2>Four essentials. <em>One standard.</em></h2>
-        <p>Boxing Day Sale prices are shown in Canadian dollars, with regular prices struck through. GST/HST and any applicable provincial taxes are calculated at checkout. Every Bergcore product begins with a single, traceable botanical — prepared with restraint, labelled with honesty.</p>
+        <p>Boxing Day Sale prices are shown in Canadian dollars, with regular prices struck through. To order, send us an email enquiry at <a href="mailto:support@bergcore.ca" style="color:var(--gold2)">support@bergcore.ca</a> — GST/HST and any applicable provincial taxes are calculated on order confirmation. We ship across Canada, to all provinces and territories.</p>
         <div class="rule"></div>
       </div>
 
@@ -303,7 +300,7 @@ footer{border-top:1px solid var(--line-soft);padding:4rem 0 2.6rem;background:#0
               <li><b>Origin</b>From the Himalayas · Made in India · Proudly Canadian</li>
             </ul>
             <p class="price" aria-label="Boxing Day Sale price 89 Canadian dollars. Regular price 119 Canadian dollars."><span aria-hidden="true"><s>CAD $119</s>CAD $89<span class="sale-note">Boxing Day Sale Price</span></span></p>
-            <button class="btn add" type="button" aria-disabled="true">Add to Cart</button>
+            <a class="btn" href="mailto:support@bergcore.ca?subject=Order%20enquiry%20-%20Shilajit%20Gold&amp;body=Hello%20Bergcore%2C%0A%0AI%20would%20like%20to%20order%3A%0AProduct%3A%20Shilajit%20Gold%0AQuantity%3A%20%0AName%3A%20%0ADelivery%20address%20(city%2C%20province%2C%20postal%20code)%3A%20%0A%0AThank%20you." aria-label="Order Shilajit Gold by email enquiry">Order by Email</a>
           </div>
         </article>
 
@@ -316,14 +313,14 @@ footer{border-top:1px solid var(--line-soft);padding:4rem 0 2.6rem;background:#0
           <div class="body">
             <p class="kind">Advanced Root Extract</p>
             <h3>Ashwagandha KSM-66®</h3>
-            <p class="desc">The most studied ashwagandha root extract in the world, in our new black-and-gold pack. Traditionally used in Ayurveda to support calm, balance and everyday resilience.</p>
+            <p class="desc">The most studied ashwagandha root extract in the world, in the black-and-gold Bergcore pack. Traditionally used in Ayurveda to support calm, balance and everyday resilience.</p>
             <ul>
               <li><b>Form</b>60 vegetarian capsules · vegan · gluten-free · non-GMO</li>
               <li><b>How to use</b>Take daily with water, as directed on the label</li>
               <li><b>Origin</b>Made in Canada · Sourced from India · Proudly Canadian</li>
             </ul>
             <p class="price" aria-label="Boxing Day Sale price 39 Canadian dollars. Regular price 54 Canadian dollars."><span aria-hidden="true"><s>CAD $54</s>CAD $39<span class="sale-note">Boxing Day Sale Price</span></span></p>
-            <button class="btn add" type="button" aria-disabled="true">Add to Cart</button>
+            <a class="btn" href="mailto:support@bergcore.ca?subject=Order%20enquiry%20-%20Ashwagandha%20KSM-66&amp;body=Hello%20Bergcore%2C%0A%0AI%20would%20like%20to%20order%3A%0AProduct%3A%20Ashwagandha%20KSM-66%0AQuantity%3A%20%0AName%3A%20%0ADelivery%20address%20(city%2C%20province%2C%20postal%20code)%3A%20%0A%0AThank%20you." aria-label="Order Ashwagandha KSM-66® by email enquiry">Order by Email</a>
           </div>
         </article>
 
@@ -336,14 +333,14 @@ footer{border-top:1px solid var(--line-soft);padding:4rem 0 2.6rem;background:#0
           <div class="body">
             <p class="kind">Ultra-Potent Root Extract</p>
             <h3>Turmeric KSM-Turmeric™</h3>
-            <p class="desc">The golden root, concentrated. Organic full-spectrum curcumin in our new black-and-gold pack, made for an everyday wellness routine that lasts.</p>
+            <p class="desc">The golden root, concentrated. Organic full-spectrum curcumin in the black-and-gold Bergcore pack, made for an everyday wellness routine that lasts.</p>
             <ul>
               <li><b>Form</b>60 vegetarian capsules · organic full-spectrum curcumin</li>
               <li><b>How to use</b>Take daily with water, as directed on the label</li>
               <li><b>Origin</b>Made in Canada · Sourced from India · Proudly Canadian</li>
             </ul>
             <p class="price" aria-label="Boxing Day Sale price 39 Canadian dollars. Regular price 54 Canadian dollars."><span aria-hidden="true"><s>CAD $54</s>CAD $39<span class="sale-note">Boxing Day Sale Price</span></span></p>
-            <button class="btn add" type="button" aria-disabled="true">Add to Cart</button>
+            <a class="btn" href="mailto:support@bergcore.ca?subject=Order%20enquiry%20-%20Turmeric%20KSM-Turmeric&amp;body=Hello%20Bergcore%2C%0A%0AI%20would%20like%20to%20order%3A%0AProduct%3A%20Turmeric%20KSM-Turmeric%0AQuantity%3A%20%0AName%3A%20%0ADelivery%20address%20(city%2C%20province%2C%20postal%20code)%3A%20%0A%0AThank%20you." aria-label="Order Turmeric KSM-Turmeric™ by email enquiry">Order by Email</a>
           </div>
         </article>
 
@@ -363,7 +360,7 @@ footer{border-top:1px solid var(--line-soft);padding:4rem 0 2.6rem;background:#0
               <li><b>Origin</b>Bergcore gear · Proudly Canadian</li>
             </ul>
             <p class="price" aria-label="Boxing Day Sale price 15 Canadian dollars. Regular price 20 Canadian dollars."><span aria-hidden="true"><s>CAD $20</s>CAD $15<span class="sale-note">Boxing Day Sale Price</span></span></p>
-            <button class="btn add" type="button" aria-disabled="true">Add to Cart</button>
+            <a class="btn" href="mailto:support@bergcore.ca?subject=Order%20enquiry%20-%20Bergcore%20Shaker&amp;body=Hello%20Bergcore%2C%0A%0AI%20would%20like%20to%20order%3A%0AProduct%3A%20Bergcore%20Shaker%0AQuantity%3A%20%0AName%3A%20%0ADelivery%20address%20(city%2C%20province%2C%20postal%20code)%3A%20%0A%0AThank%20you." aria-label="Order Bergcore Shaker by email enquiry">Order by Email</a>
           </div>
         </article>
       </div>
@@ -375,7 +372,7 @@ footer{border-top:1px solid var(--line-soft);padding:4rem 0 2.6rem;background:#0
       <div class="sec-head">
         <p class="eyebrow">Launching Soon · The Ayurvedic Range</p>
         <h2>Four more from <em>the mountain.</em></h2>
-        <p>The Bergcore range is growing — the way a range should. Moringa, Triphala, Brahmi and Shatavari join the collection soon in the same black-and-gold pack, with preview prices in Canadian dollars and final details confirmed at launch.</p>
+        <p>The Bergcore range is growing — the way a range should. Moringa, Triphala, Brahmi and Shatavari join the collection soon in the same black-and-gold pack. Prices are shown in Canadian dollars.</p>
         <div class="rule"></div>
       </div>
 
@@ -395,8 +392,8 @@ footer{border-top:1px solid var(--line-soft);padding:4rem 0 2.6rem;background:#0
               <li><b>How to use</b>Take daily with water, as directed on the label</li>
               <li><b>Origin</b>From the Himalayas · Made in India · Proudly Canadian</li>
             </ul>
-            <p class="price" aria-label="Preview price 34 Canadian dollars, launching soon."><span aria-hidden="true">CAD $34<span class="preview-note">Preview Price · Launching Soon</span></span></p>
-            <button class="btn ghost add soon" type="button" aria-disabled="true">Coming Soon</button>
+            <p class="price" aria-label="Price 34 Canadian dollars, launching soon."><span aria-hidden="true">CAD $34<span class="soon-note">Launching Soon</span></span></p>
+            <button class="btn ghost" type="button" disabled aria-disabled="true">Coming Soon</button>
           </div>
         </article>
 
@@ -415,8 +412,8 @@ footer{border-top:1px solid var(--line-soft);padding:4rem 0 2.6rem;background:#0
               <li><b>How to use</b>Take daily with water, as directed on the label</li>
               <li><b>Origin</b>From the Himalayas · Made in India · Proudly Canadian</li>
             </ul>
-            <p class="price" aria-label="Preview price 34 Canadian dollars, launching soon."><span aria-hidden="true">CAD $34<span class="preview-note">Preview Price · Launching Soon</span></span></p>
-            <button class="btn ghost add soon" type="button" aria-disabled="true">Coming Soon</button>
+            <p class="price" aria-label="Price 34 Canadian dollars, launching soon."><span aria-hidden="true">CAD $34<span class="soon-note">Launching Soon</span></span></p>
+            <button class="btn ghost" type="button" disabled aria-disabled="true">Coming Soon</button>
           </div>
         </article>
 
@@ -435,8 +432,8 @@ footer{border-top:1px solid var(--line-soft);padding:4rem 0 2.6rem;background:#0
               <li><b>How to use</b>Take daily with water, as directed on the label</li>
               <li><b>Origin</b>From the Himalayas · Made in India · Proudly Canadian</li>
             </ul>
-            <p class="price" aria-label="Preview price 39 Canadian dollars, launching soon."><span aria-hidden="true">CAD $39<span class="preview-note">Preview Price · Launching Soon</span></span></p>
-            <button class="btn ghost add soon" type="button" aria-disabled="true">Coming Soon</button>
+            <p class="price" aria-label="Price 39 Canadian dollars, launching soon."><span aria-hidden="true">CAD $39<span class="soon-note">Launching Soon</span></span></p>
+            <button class="btn ghost" type="button" disabled aria-disabled="true">Coming Soon</button>
           </div>
         </article>
 
@@ -449,14 +446,14 @@ footer{border-top:1px solid var(--line-soft);padding:4rem 0 2.6rem;background:#0
           <div class="body">
             <p class="kind">Women's Wellness Capsules</p>
             <h3>Shatavari Women's Wellness Capsules</h3>
-            <p class="desc">Ayurveda's classic women's herb, traditionally used to support balance and everyday wellbeing through every stage of life.</p>
+            <p class="desc">Ayurveda's classic women's herb, traditionally used to support balance and everyday well-being through every stage of life.</p>
             <ul>
               <li><b>Form</b>60 vegetarian capsules</li>
               <li><b>How to use</b>Take daily with water, as directed on the label</li>
               <li><b>Origin</b>From the Himalayas · Made in India · Proudly Canadian</li>
             </ul>
-            <p class="price" aria-label="Preview price 39 Canadian dollars, launching soon."><span aria-hidden="true">CAD $39<span class="preview-note">Preview Price · Launching Soon</span></span></p>
-            <button class="btn ghost add soon" type="button" aria-disabled="true">Coming Soon</button>
+            <p class="price" aria-label="Price 39 Canadian dollars, launching soon."><span aria-hidden="true">CAD $39<span class="soon-note">Launching Soon</span></span></p>
+            <button class="btn ghost" type="button" disabled aria-disabled="true">Coming Soon</button>
           </div>
         </article>
       </div>
@@ -538,7 +535,7 @@ footer{border-top:1px solid var(--line-soft);padding:4rem 0 2.6rem;background:#0
         </details>
         <details>
           <summary>What is launching soon?</summary>
-          <p>Four Ayurvedic capsule products join the range soon: Moringa Leaf Capsules (CAD $34), Triphala Three-Fruit Capsules (CAD $34), Brahmi Focus Capsules (CAD $39) and Shatavari Women's Wellness Capsules (CAD $39) — each 60 vegetarian capsules in the black-and-gold Bergcore pack. Preview prices are shown above; final details are confirmed at launch.</p>
+          <p>Four Ayurvedic capsule products join the range soon: Moringa Leaf Capsules (CAD $34), Triphala Three-Fruit Capsules (CAD $34), Brahmi Focus Capsules (CAD $39) and Shatavari Women's Wellness Capsules (CAD $39) — each 60 vegetarian capsules in the black-and-gold Bergcore pack. Email <a href="mailto:support@bergcore.ca" style="color:var(--gold2)">support@bergcore.ca</a> to be notified when they arrive.</p>
         </details>
         <details>
           <summary>Are the capsules vegetarian?</summary>
@@ -550,11 +547,11 @@ footer{border-top:1px solid var(--line-soft);padding:4rem 0 2.6rem;background:#0
         </details>
         <details>
           <summary>Do you ship across Canada?</summary>
-          <p>Yes — Bergcore ships to all provinces and territories. Delivery estimates for your address will be shown at checkout; any free-shipping threshold is pending owner confirmation before launch.</p>
+          <p>Yes — Bergcore ships across Canada, to all provinces and territories. Shipping charges and the delivery estimate for your address are confirmed by email when you place your order enquiry.</p>
         </details>
         <details>
           <summary>How are taxes calculated?</summary>
-          <p>Prices are shown in Canadian dollars. GST/HST and any applicable provincial taxes are calculated at checkout based on your delivery address.</p>
+          <p>Prices are shown in Canadian dollars. GST/HST and any applicable provincial taxes are calculated on order confirmation, based on your delivery province or territory.</p>
         </details>
         <details>
           <summary>Who should check with a healthcare practitioner first?</summary>
@@ -562,7 +559,7 @@ footer{border-top:1px solid var(--line-soft);padding:4rem 0 2.6rem;background:#0
         </details>
         <details>
           <summary>How do I reach Bergcore?</summary>
-          <p>Write to us at <a href="mailto:support@bergcore.ca" style="color:var(--gold2)">support@bergcore.ca</a> — we reply from Canada.</p>
+          <p>To order, or for any question about a product, send an email enquiry to <a href="mailto:support@bergcore.ca" style="color:var(--gold2)">support@bergcore.ca</a> — we reply from Canada. WhatsApp ordering is coming soon.</p>
         </details>
       </div>
     </div>
@@ -616,27 +613,12 @@ footer{border-top:1px solid var(--line-soft);padding:4rem 0 2.6rem;background:#0
     </div>
     <div class="legal">
       <span>© 2026 Bergcore Canada · bergcore.ca · Proudly Canadian</span>
-      <span>Prices in CAD. GST/HST and applicable provincial taxes calculated at checkout.</span>
+      <span>Prices in CAD. GST/HST and applicable provincial taxes calculated on order confirmation. Ships across Canada.</span>
       <span>Natural health products are not intended to diagnose, treat, cure or prevent any disease. Always read the label and follow the directions for use. Consult a healthcare practitioner before use, especially if you are pregnant or nursing, taking medication, or have a medical condition. Keep out of reach of children.</span>
     </div>
   </div>
 </footer>
 
-<div class="toast" id="toast" role="status" aria-live="polite">This is a preview — checkout opens at launch on bergcore.ca.</div>
 
-<script>
-(function(){
-  var toast=document.getElementById('toast'), t;
-  document.querySelectorAll('.add').forEach(function(b){
-    b.addEventListener('click',function(){
-      toast.textContent=b.classList.contains('soon')
-        ? 'Launching soon at bergcore.ca — preview price shown.'
-        : 'This is a preview — checkout opens at launch on bergcore.ca.';
-      toast.classList.add('show');
-      clearTimeout(t); t=setTimeout(function(){toast.classList.remove('show')},3200);
-    });
-  });
-})();
-</script>
 </body>
 </html>
