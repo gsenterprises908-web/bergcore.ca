@@ -158,6 +158,15 @@ footer{border-top:1px solid var(--line-soft);padding:4rem 0 2.6rem;background:#0
 .foot p,.foot a{color:var(--muted);font-size:.98rem}
 .foot a{display:block;text-decoration:none;padding:.5rem 0;min-height:38px}
 .foot a:hover{color:var(--gold2)}
+.contact{margin-top:3rem;padding-top:2.2rem;border-top:1px solid var(--line-soft);text-align:center}
+.contact h4{letter-spacing:.28em;text-transform:uppercase;font-size:.74rem;color:var(--gold2);margin:0 0 .7rem;font-weight:500}
+.contact p{color:var(--muted);margin:0 auto 1.5rem;max-width:34rem;font-size:.98rem}
+.contact-actions{display:flex;flex-wrap:wrap;gap:.9rem;justify-content:center}
+.contact-btn{text-transform:none;letter-spacing:.04em;font-size:.95rem}
+.btn.whatsapp-soon{background:rgba(255,255,255,.04);border-color:rgba(205,192,168,.28);color:var(--faint);
+  cursor:not-allowed;opacity:.62;filter:grayscale(1)}
+.btn.whatsapp-soon:hover{filter:grayscale(1);background:rgba(255,255,255,.04)}
+@media (max-width:560px){.contact-actions{flex-direction:column}.contact-btn{width:100%}}
 .legal{margin-top:3rem;padding-top:1.7rem;border-top:1px solid var(--line-soft);color:var(--faint);font-size:.87rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 .legal span:last-child{flex-basis:100%;max-width:64rem}
 .toast{position:fixed;left:50%;bottom:calc(22px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));transform:translate(-50%,140%);
@@ -595,6 +604,14 @@ footer{border-top:1px solid var(--line-soft);padding:4rem 0 2.6rem;background:#0
         <a href="#faq">FAQ</a>
         <a href="mailto:support@bergcore.ca">support@bergcore.ca</a>
         <a href="https://www.bergcore.ca">www.bergcore.ca</a>
+      </div>
+    </div>
+    <div class="contact">
+      <h4>Contact</h4>
+      <p>Questions about an order or a product? Send us an enquiry by email.</p>
+      <div class="contact-actions">
+        <a class="btn contact-btn" href="mailto:support@bergcore.ca">Email us — support@bergcore.ca</a>
+        <button class="btn contact-btn whatsapp-soon" type="button" disabled aria-disabled="true">WhatsApp — Coming Soon</button>
       </div>
     </div>
     <div class="legal">
